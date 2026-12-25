@@ -6,14 +6,15 @@ This document describes the **Cursor / filesystem workspace** that wraps the pub
 
 | Path | Role | In Git? |
 |------|------|---------|
-| `Repository/` | Canonical [HPI website and research repo](https://github.com/svtmzt/human-prosperity-initiative); `main` is the integration branch | Yes |
-| `Operations/` | Private consolidation inventories, acceptance logs, checksums, non-canonical Drive snapshots | No (local only) |
-| `Quality Assurance/` | Byte-preserved historical QA and AI evaluation runs (HPI-CON-01) | No |
-| `README.md`, `PROJECT-INDEX.md`, `CONSOLIDATION-REPORT.md` | Workspace index and CON acceptance at parent level | No |
+| `Repository/` (this repo) | Canonical [HPI website and research repo](https://github.com/svtmzt/human-prosperity-initiative); **open this folder** or root [`HPI.code-workspace`](../HPI.code-workspace) for daily work | Yes |
+| `Operations/` | Private inventories, acceptance logs, Drive snapshots | No (local only) |
+| `Operations/archive/quality-assurance-con01/` | Frozen HPI-CON-01 QA evidence (63 files) | No |
+| `Quality Assurance` (symlink) | Points to the archive path above for legacy documented URLs | No |
+| Parent `README.md`, `PROJECT-INDEX.md`, `CONSOLIDATION-REPORT.md` | Local index only when using the wide workspace folder | No |
 
 ## Working copies
 
-- **Build output:** `Repository/dist/` and `Repository/qa-artifacts/` are git-ignored. Scripts write QA artifacts under `qa-artifacts/`; do not treat them as long-term evidence unless copied to `Operations/` or `Quality Assurance/` with a recorded run ID.
+- **Build output:** `Repository/dist/` and `Repository/qa-artifacts/` are git-ignored. Scripts write QA artifacts under `qa-artifacts/` only; long-term evidence belongs in `Operations/` (or `Operations/archive/`) with a manifest, not in Git.
 - **CON-01 browser report:** canonical copy `../Operations/final-browser-report.json` (SHA documented in parent `PROJECT-INDEX.md`).
 - **Private science/runtime:** `~/Library/Application Support/HPI/` — never commit or publish.
 

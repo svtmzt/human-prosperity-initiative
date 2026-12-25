@@ -55,6 +55,10 @@ Contributions are welcome from economists, social scientists, public-sector prac
 
 Please never publish identifying participant data, private records, credentials, or unpublished third-party datasets.
 
+## Local checkout layout
+
+Open this repository folder directly, or use [`HPI.code-workspace`](HPI.code-workspace) in Cursor/VS Code. Historical acceptance files and private audit metadata live **outside** this Git tree on the maintainer machine (`Operations/archive/`); see [workspace-layout.md](docs/workspace-layout.md).
+
 ## Open knowledge and future foundation
 
 The long-term aspiration is to establish an independent public-interest foundation **if** there is sufficient community support, governance capacity and legal/financial feasibility. This repository is currently held by the founding GitHub account, not an incorporated foundation. Organisational form and public accountability will be discussed openly before incorporation.
