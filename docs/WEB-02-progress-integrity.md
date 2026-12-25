@@ -35,4 +35,4 @@
 6. Unsafe issue text rendered literally with DOM text APIs rather than HTML.
 7. Real Chromium keyboard/assistive names, axe WCAG 2.2 AA and screenshots of first-party pages on mobile and desktop.
 
-**Acceptance:** [WEB-02.4 #33](https://github.com/saver1991/human-prosperity-initiative/issues/33). Final implementation status must be recorded only after real CI, preview and merge checks pass.
+**Acceptance:** [WEB-02.4 #33](https://github.com/svtmzt/human-prosperity-initiative/issues/33). Final implementation status must be recorded only after real CI, preview and merge checks pass.

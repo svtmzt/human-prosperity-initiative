@@ -41,7 +41,7 @@
    first.href=path;actions.append(first);
   }
   const discuss=text("a","Discuss or edit on GitHub (external) ↗","issue-discuss");
-  discuss.href="https://github.com/saver1991/human-prosperity-initiative/issues/"+issue.number;
+  discuss.href="https://github.com/svtmzt/human-prosperity-initiative/issues/"+issue.number;
   discuss.target="_blank";discuss.rel="noopener noreferrer";
   actions.append(discuss);
   item.append(top,title,actions);target.append(item);

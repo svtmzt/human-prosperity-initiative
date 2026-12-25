@@ -1,6 +1,6 @@
 # F0-04.8 — HPI business-model alternatives: an open hypothesis
 
-**Date:** 6 November 2026. **Decision status:** DEFERRED; options recorded for future review only. **No legal structure selected, no company registered, no donor or investor approach authorised.** Parent programme: [F0-04](../roadmap.md), issue [#54](https://github.com/saver1991/human-prosperity-initiative/issues/54).
+**Date:** 6 November 2026. **Decision status:** DEFERRED; options recorded for future review only. **No legal structure selected, no company registered, no donor or investor approach authorised.** Parent programme: [F0-04](../roadmap.md), issue [#54](https://github.com/svtmzt/human-prosperity-initiative/issues/54).
 
 ## Strategic question
 
@@ -41,6 +41,6 @@ HPI should pursue **research and the tools that make research possible**, while 
 
 ## Next decision gate — later, not now
 
-Research [F0-04.2](https://github.com/saver1991/human-prosperity-initiative/issues/47), [F0-04.4](https://github.com/saver1991/human-prosperity-initiative/issues/52), [F0-04.5](https://github.com/saver1991/human-prosperity-initiative/issues/49) and [RT-01](https://github.com/saver1991/human-prosperity-initiative/issues/55) first. Then prepare an evidence-based comparison and request an attributable founder decision under [F0-04.8 #54](https://github.com/saver1991/human-prosperity-initiative/issues/54).
+Research [F0-04.2](https://github.com/svtmzt/human-prosperity-initiative/issues/47), [F0-04.4](https://github.com/svtmzt/human-prosperity-initiative/issues/52), [F0-04.5](https://github.com/svtmzt/human-prosperity-initiative/issues/49) and [RT-01](https://github.com/svtmzt/human-prosperity-initiative/issues/55) first. Then prepare an evidence-based comparison and request an attributable founder decision under [F0-04.8 #54](https://github.com/svtmzt/human-prosperity-initiative/issues/54).
 
 **This document is a hypothesis register, not an incorporated legal entity, a legal opinion or an approved commercialisation strategy.**

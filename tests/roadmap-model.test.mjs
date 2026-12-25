@@ -24,7 +24,7 @@ test("public source contract has one stable ID per roadmap initiative, epic and 
  assert.ok(web.epics.filter(x=>["WEB-02.4","WEB-02.5"].includes(x.id)).every(x=>x.tasks.every(t=>t.status==="complete"&&t.evidence)));
  assert.deepEqual(project.initiatives.find(x=>x.id==="WEB-02").deliveredEpics,["WEB-02.1","WEB-02.2","WEB-02.3","WEB-02.4","WEB-02.5","WEB-02.6"]);
  assert.deepEqual(project.initiatives.find(x=>x.id==="WEB-02").pendingFounderApproval,[]);
- assert.ok(data.initiatives.flatMap(x=>x.epics).every(x=>x.tasks.every(t=>t.sourceIssue===null||/^https:\/\/github\.com\/(?:saver1991|svtmzt)\/human-prosperity-initiative\/issues\/\d+$/.test(t.sourceIssue))));
+ assert.ok(data.initiatives.flatMap(x=>x.epics).every(x=>x.tasks.every(t=>t.sourceIssue===null||/^https:\/\/github\.com\/svtmzt\/human-prosperity-initiative\/issues\/\d+$/.test(t.sourceIssue))));
 });
 test("sensitive or unrecognised keys cannot be published",()=>{
  const v=copy(details);v.initiatives[0].secretToken="should-not-leak";

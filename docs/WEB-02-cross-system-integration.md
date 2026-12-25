@@ -33,4 +33,4 @@ Before registering WEB-02, the **production** HubOS Neon store already contained
 - SolOS Vercel Deployment Protection may prevent anonymous public access to its dashboard; this policy is deliberately not disabled to simplify QA.
 - No new paid plan, shared database, key, webhook, automation, GitHub Actions workflow or agent task execution was introduced.
 
-**Acceptance tracking:** [WEB-02.5 #34](https://github.com/saver1991/human-prosperity-initiative/issues/34), [SolOS #87](https://github.com/saver1991/solOS-core/issues/87) and [HubOS #129](https://github.com/saver1991/the-hub-os/issues/129). Full cross-system endpoint and accessibility regression belongs to WEB-02.6.
+**Acceptance tracking:** [WEB-02.5 #34](https://github.com/svtmzt/human-prosperity-initiative/issues/34), [SolOS #87](https://github.com/saver1991/solOS-core/issues/87) and [HubOS #129](https://github.com/saver1991/the-hub-os/issues/129). Full cross-system endpoint and accessibility regression belongs to WEB-02.6.

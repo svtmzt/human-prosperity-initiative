@@ -101,7 +101,7 @@ function epicPanel(e){
  const done=e.tasks.filter(t=>t.status==="complete").length;
  const documented=e.tasks.filter(t=>t.status==="documented").length;
  const activity=e.issue?'<a class="rp-epic-history" href="/activity#issue-'+e.issue+'">Read the latest public issue state on HPI ↗</a>':"";
- const external=e.issue?'<a class="rp-epic-edit" href="https://github.com/saver1991/human-prosperity-initiative/issues/'+e.issue+'" target="_blank" rel="noopener noreferrer">Discuss or propose edits on GitHub (external) ↗</a>':"";
+ const external=e.issue?'<a class="rp-epic-edit" href="https://github.com/svtmzt/human-prosperity-initiative/issues/'+e.issue+'" target="_blank" rel="noopener noreferrer">Discuss or propose edits on GitHub (external) ↗</a>':"";
  return '<article class="rp-epic" id="epic-'+safe(slug(e.id))+'">'+
  '<div class="rp-epic-heading"><div><span class="rp-epic-id">'+safe(e.id)+'</span>'+
  '<h3>'+safe(e.title)+'</h3></div>'+statusBadge(e.status)+'</div>'+

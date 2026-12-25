@@ -33,7 +33,7 @@
               "id": "F0-01.1-T01",
               "title": "Publish V0.4 draft with scientific and ethical safeguards",
               "status": "documented",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/24"
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/24"
             },
             {
               "id": "F0-01.1-T02",
@@ -95,29 +95,29 @@
               "id": "F0-02.1-T01",
               "title": "Define databases, search strings, years, languages and inclusion/exclusion rules per domain.",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/3",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/45"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/3",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/45"
             },
             {
               "id": "F0-02.1-T02",
               "title": "Add a public search log with queries, date, source, duplicates and screening outcomes.",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/3",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/45"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/3",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/45"
             },
             {
               "id": "F0-02.1-T03",
               "title": "Identify risk-of-bias criteria and protocol registration needs for a future formal review.",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/3",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/45"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/3",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/45"
             },
             {
               "id": "F0-02.1-T04",
               "title": "Include negative/null results and contradictory findings.",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/3",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/45"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/3",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/45"
             }
           ]
         },
@@ -131,36 +131,36 @@
               "id": "F0-02.2-T01",
               "title": "Target at least 10 high-relevance rigorous studies/reviews per area where available (not a quota of positive studies).",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/1",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/45"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/1",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/45"
             },
             {
               "id": "F0-02.2-T02",
               "title": "Capture design, country, participants, comparator, primary outcome, effect size, confidence interval, follow-up and cost where reported.",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/1",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/45"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/1",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/45"
             },
             {
               "id": "F0-02.2-T03",
               "title": "Compare benefit *applications* vs confirmed *receipt*; programme enrolment vs durable outcome.",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/1",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/45"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/1",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/45"
             },
             {
               "id": "F0-02.2-T04",
               "title": "Capture transferability constraints, adverse effects, equity and potential displacement.",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/1",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/45"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/1",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/45"
             },
             {
               "id": "F0-02.2-T05",
               "title": "Update research/evidence-ledger.csv and research/F0-02-opportunity-assessment.md.",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/1",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/45"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/1",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/45"
             }
           ]
         },
@@ -174,29 +174,29 @@
               "id": "F0-02.3-T01",
               "title": "Identify 1–2 feasible jurisdictions and affected populations from publicly available non-identifying data.",
               "status": "documented",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/2",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/46"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/2",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/46"
             },
             {
               "id": "F0-02.3-T02",
               "title": "Map existing public benefits/services, implementing organisations and eligibility barriers.",
               "status": "documented",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/2",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/46"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/2",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/46"
             },
             {
               "id": "F0-02.3-T03",
               "title": "Estimate data availability, legal constraints, accessibility, cultural and language issues and provisional cost.",
               "status": "documented",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/2",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/46"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/2",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/46"
             },
             {
               "id": "F0-02.3-T04",
               "title": "Evaluate whether HPI adds research/replication capacity others lack.",
               "status": "documented",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/2",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/46"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/2",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/46"
             }
           ]
         },
@@ -210,29 +210,29 @@
               "id": "F0-02.4-T01",
               "title": "Define partner eligibility and independence criteria.",
               "status": "documented",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/4",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/83"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/4",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/83"
             },
             {
               "id": "F0-02.4-T02",
               "title": "Create a low-burden consultation plan for affected communities, including non-digital options.",
               "status": "documented",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/4",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/83"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/4",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/83"
             },
             {
               "id": "F0-02.4-T03",
               "title": "Identify lawful bases for any data access, participant consent and independent review.",
               "status": "documented",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/4",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/83"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/4",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/83"
             },
             {
               "id": "F0-02.4-T04",
               "title": "Identify safeguarding, language/accessibility, conflicts and grievance channels.",
               "status": "documented",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/4",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/83"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/4",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/83"
             }
           ]
         },
@@ -246,25 +246,25 @@
               "id": "F0-02.5-T01",
               "title": "Score all candidate options with sources, uncertainties and independent input.",
               "status": "planned",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/7"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/7"
             },
             {
               "id": "F0-02.5-T02",
               "title": "Exclude those without lawful data access or with unmitigable ethical risks regardless of score.",
               "status": "planned",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/7"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/7"
             },
             {
               "id": "F0-02.5-T03",
               "title": "Document counterarguments and unresolved evidence.",
               "status": "planned",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/7"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/7"
             },
             {
               "id": "F0-02.5-T04",
               "title": "Publish go/no-go decision and first pilot concept note inputs.",
               "status": "planned",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/7"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/7"
             }
           ]
         },
@@ -278,15 +278,15 @@
               "id": "F0-02.6-T01",
               "title": "Apply official weighted rubric to Newham with verified 60+ income deprivation and no fabricated scoring",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/71",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/74"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/71",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/74"
             },
             {
               "id": "F0-02.6-T02",
               "title": "Publish evidence conflicts, unapproved critical gates, counterarguments and desk-only go/no-go",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/71",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/74"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/71",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/74"
             }
           ]
         },
@@ -300,19 +300,19 @@
               "id": "F0-02.7-T01",
               "title": "Appoint and verify accountable lawful sponsor, qualified external reviewer and safeguarding lead",
               "status": "planned",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/82"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/82"
             },
             {
               "id": "F0-02.7-T02",
               "title": "Obtain independent legal, ethics, privacy and community oversight before any person is approached",
               "status": "planned",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/82"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/82"
             },
             {
               "id": "F0-02.7-T03",
               "title": "Conduct protected consultations only with real authorisation and record reasoned consented input and no-go decision",
               "status": "planned",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/82"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/82"
             }
           ]
         }
@@ -356,7 +356,7 @@
               "id": "F0-03.0-T01",
               "title": "Publish candidate multidimensional measurement framework",
               "status": "documented",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/17"
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/17"
             },
             {
               "id": "F0-03.0-T02",
@@ -375,29 +375,29 @@
               "id": "F0-03.2-T01",
               "title": "Review public DWP/MHCLG/Newham evidence by original geography, population, date and legal source scope",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/68",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/69"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/68",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/69"
             },
             {
               "id": "F0-03.2-T02",
               "title": "Audit every one of the 15 F0-03 candidate measures, identify missing primary outcome and invalid proxies",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/68",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/69"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/68",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/69"
             },
             {
               "id": "F0-03.2-T03",
               "title": "Produce falsifiable Newham Pension Credit desk pre-protocol, harms, equity, additionality and legal/ethics stop criteria",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/68",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/69"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/68",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/69"
             },
             {
               "id": "F0-03.2-T04",
               "title": "Publish deterministic HPI readout, first-party evidence links, negative tests and Playwright safeguards",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/68",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/69"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/68",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/69"
             }
           ]
         }
@@ -445,7 +445,7 @@
               "id": "F0-03.1.1-T01",
               "title": "Publish internal critical pre-review and independent reviewer form",
               "status": "documented",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/27"
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/27"
             },
             {
               "id": "F0-03.1.1-T02",
@@ -474,8 +474,8 @@
               "id": "F0-03.1.2-T01",
               "title": "Provide source-specific review questions, scientific objections, governance and blank response protocol",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/73",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/74"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/73",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/74"
             }
           ]
         }
@@ -551,7 +551,7 @@
               "id": "F0-04.1-T01",
               "title": "Publish provisional decision rights, conflict and legal options policies",
               "status": "documented",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/25",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/25",
               "assurance": {
                 "independentReview": "not_verified",
                 "ratified": false,
@@ -574,7 +574,7 @@
               "id": "F0-04.1-T03",
               "title": "Establish secure human-owned safeguarding channel",
               "status": "planned",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/26",
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/26",
               "assurance": {
                 "independentReview": "not_verified",
                 "ratified": false,
@@ -594,8 +594,8 @@
               "id": "F0-04.2-T01",
               "title": "Compare CIO, charitable company, CIC and qualified fiscal-host options",
               "status": "documented",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/47",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/75",
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/47",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/75",
               "assurance": {
                 "independentReview": "not_verified",
                 "ratified": false,
@@ -607,8 +607,8 @@
               "id": "F0-04.2-T02",
               "title": "Draft international charitable purposes and constitution for legal review",
               "status": "documented",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/47",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/75",
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/47",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/75",
               "assurance": {
                 "independentReview": "not_verified",
                 "ratified": false,
@@ -620,8 +620,8 @@
               "id": "F0-04.2-T03",
               "title": "Map governance, tax, founder-employment and formation legal questions",
               "status": "documented",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/47",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/75",
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/47",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/75",
               "assurance": {
                 "independentReview": "not_verified",
                 "ratified": false,
@@ -633,8 +633,8 @@
               "id": "F0-04.2-T04",
               "title": "Publish reasoned legal-option choice for founder review",
               "status": "documented",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/47",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/75",
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/47",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/75",
               "assurance": {
                 "independentReview": "not_verified",
                 "ratified": false,
@@ -654,8 +654,8 @@
               "id": "F0-04.3-T01",
               "title": "Specify trustee/board capability and independence matrix",
               "status": "documented",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/48",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/76",
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/48",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/76",
               "assurance": {
                 "independentReview": "not_verified",
                 "ratified": false,
@@ -667,8 +667,8 @@
               "id": "F0-04.3-T02",
               "title": "Draft delegation, spending approvals and conflict-of-interest controls",
               "status": "documented",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/48",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/76",
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/48",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/76",
               "assurance": {
                 "independentReview": "not_verified",
                 "ratified": false,
@@ -680,8 +680,8 @@
               "id": "F0-04.3-T03",
               "title": "Prepare finance, anti-fraud, procurement and scientific independence policies",
               "status": "documented",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/48",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/76",
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/48",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/76",
               "assurance": {
                 "independentReview": "not_verified",
                 "ratified": false,
@@ -693,8 +693,8 @@
               "id": "F0-04.3-T04",
               "title": "Plan responsible safeguarding/accountability appointments without claiming they exist",
               "status": "documented",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/48",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/76",
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/48",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/76",
               "assurance": {
                 "independentReview": "not_verified",
                 "ratified": false,
@@ -714,8 +714,8 @@
               "id": "F0-04.4-T01",
               "title": "Model lean/base/expanded organisational and delivery costs",
               "status": "documented",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/52",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/75",
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/52",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/75",
               "assurance": {
                 "independentReview": "not_verified",
                 "ratified": false,
@@ -727,8 +727,8 @@
               "id": "F0-04.4-T02",
               "title": "Separate unrestricted core support from restricted grants and in-kind resources",
               "status": "documented",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/52",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/75",
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/52",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/75",
               "assurance": {
                 "independentReview": "not_verified",
                 "ratified": false,
@@ -740,8 +740,8 @@
               "id": "F0-04.4-T03",
               "title": "Model reserves, FX exposure, cash runway and zero-awards case",
               "status": "documented",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/52",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/75",
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/52",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/75",
               "assurance": {
                 "independentReview": "not_verified",
                 "ratified": false,
@@ -753,8 +753,8 @@
               "id": "F0-04.4-T04",
               "title": "Prepare documentation and accounting review gate",
               "status": "documented",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/52",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/75",
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/52",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/75",
               "assurance": {
                 "independentReview": "not_verified",
                 "ratified": false,
@@ -774,8 +774,8 @@
               "id": "F0-04.5-T01",
               "title": "Build dated, source-verified grant and funder eligibility pipeline",
               "status": "documented",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/49",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/77",
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/49",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/77",
               "assurance": {
                 "independentReview": "not_verified",
                 "ratified": false,
@@ -787,8 +787,8 @@
               "id": "F0-04.5-T02",
               "title": "Check geographic and organisation eligibility, overheads and deadlines",
               "status": "documented",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/49",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/77",
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/49",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/77",
               "assurance": {
                 "independentReview": "not_verified",
                 "ratified": false,
@@ -800,8 +800,8 @@
               "id": "F0-04.5-T03",
               "title": "Draft-only case for support and proposal/readiness templates",
               "status": "documented",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/49",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/77",
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/49",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/77",
               "assurance": {
                 "independentReview": "not_verified",
                 "ratified": false,
@@ -813,8 +813,8 @@
               "id": "F0-04.5-T04",
               "title": "Research potential fiscal hosts and research partners without outreach",
               "status": "documented",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/49",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/77",
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/49",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/77",
               "assurance": {
                 "independentReview": "not_verified",
                 "ratified": false,
@@ -834,8 +834,8 @@
               "id": "F0-04.6-T01",
               "title": "Document UK-headquartered global grant and service delivery pathways",
               "status": "documented",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/50",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/77",
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/50",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/77",
               "assurance": {
                 "independentReview": "not_verified",
                 "ratified": false,
@@ -847,8 +847,8 @@
               "id": "F0-04.6-T02",
               "title": "Write country-specific due diligence and legal/privacy safeguards checklist",
               "status": "documented",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/50",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/77",
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/50",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/77",
               "assurance": {
                 "independentReview": "not_verified",
                 "ratified": false,
@@ -860,8 +860,8 @@
               "id": "F0-04.6-T03",
               "title": "Specify partners, end-use of funds, impact monitoring and audit controls",
               "status": "documented",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/50",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/77",
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/50",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/77",
               "assurance": {
                 "independentReview": "not_verified",
                 "ratified": false,
@@ -873,8 +873,8 @@
               "id": "F0-04.6-T04",
               "title": "Compare UK/Brazil/Italy regulatory examples without choosing a pilot location",
               "status": "documented",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/50",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/77",
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/50",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/77",
               "assurance": {
                 "independentReview": "not_verified",
                 "ratified": false,
@@ -894,7 +894,7 @@
               "id": "F0-04.7-T01",
               "title": "Assemble independent legal, finance and ethics review questions",
               "status": "planned",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/51",
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/51",
               "assurance": {
                 "independentReview": "not_verified",
                 "ratified": false,
@@ -906,7 +906,7 @@
               "id": "F0-04.7-T02",
               "title": "Publish go/no-go and founder decision record with dissent and uncertainties",
               "status": "planned",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/51",
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/51",
               "assurance": {
                 "independentReview": "not_verified",
                 "ratified": false,
@@ -918,7 +918,7 @@
               "id": "F0-04.7-T03",
               "title": "Prepare conditional registration or fiscal-host setup checklist",
               "status": "planned",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/51",
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/51",
               "assurance": {
                 "independentReview": "not_verified",
                 "ratified": false,
@@ -930,7 +930,7 @@
               "id": "F0-04.7-T04",
               "title": "Confirm funding, signing authority, safeguarding and partner gates before outreach",
               "status": "planned",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/51",
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/51",
               "assurance": {
                 "independentReview": "not_verified",
                 "ratified": false,
@@ -950,7 +950,7 @@
               "id": "F0-04.8-T01",
               "title": "Compare nonprofit, CIC, mission-driven Ltd, fiscal host and dual-entity eligibility, taxes and funding pathways",
               "status": "planned",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/54",
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/54",
               "assurance": {
                 "independentReview": "not_verified",
                 "ratified": false,
@@ -962,7 +962,7 @@
               "id": "F0-04.8-T02",
               "title": "Investigate institution-paid open research infrastructure/services, costs and actual customer evidence (not assumed)",
               "status": "planned",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/54",
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/54",
               "assurance": {
                 "independentReview": "not_verified",
                 "ratified": false,
@@ -974,7 +974,7 @@
               "id": "F0-04.8-T03",
               "title": "Review mission lock, scientific independence, intellectual property and conflicts for any paid offer",
               "status": "planned",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/54",
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/54",
               "assurance": {
                 "independentReview": "not_verified",
                 "ratified": false,
@@ -986,7 +986,7 @@
               "id": "F0-04.8-T04",
               "title": "Defer founder legal/commercial model choice pending qualified legal, finance and market evidence",
               "status": "planned",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/54",
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/54",
               "assurance": {
                 "independentReview": "not_verified",
                 "ratified": false,
@@ -1028,13 +1028,13 @@
               "id": "WEB-01.1-T01",
               "title": "Protect main and verify CircleCI/Playwright site QA",
               "status": "documented",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/21"
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/21"
             },
             {
               "id": "WEB-01.1-T02",
               "title": "Run daily read-only production monitor",
               "status": "documented",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/22"
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/22"
             },
             {
               "id": "WEB-01.1-T03",
@@ -1093,36 +1093,36 @@
               "id": "WEB-02.1-T01",
               "title": "Inventory existing HPI docs/roadmap.md, portfolio/project.json, issue titles/status, review gates, /activity endpoint and SolOS snapshot, identifying overlaps and stale fields.",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/30",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/37"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/30",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/37"
             },
             {
               "id": "WEB-02.1-T02",
               "title": "Define versioned, typed public projection: stable IDs (WEB-02 etc.), names, owner *role if real*, phase, status, priority, dependencies, acceptance criteria, evidence URLs, last verified SHA/time and unavailable states.",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/30",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/37"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/30",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/37"
             },
             {
               "id": "WEB-02.1-T03",
               "title": "Define authoritative mapping (HPI versioned roadmap for initiative taxonomy, GitHub issue state for task state, HubOS governance for portfolio, SolOS reads only); prevent feedback loops and private data.",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/30",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/37"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/30",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/37"
             },
             {
               "id": "WEB-02.1-T04",
               "title": "Validate schema, provenance and allowlisted public fields; reject or hide malformed/private fields; status 'unknown' must not be presented as Done.",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/30",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/37"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/30",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/37"
             },
             {
               "id": "WEB-02.1-T05",
               "title": "Write deterministic schema fixtures/tests including unlinked issues, closed issues, status drift, source outage and stale snapshots.",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/30",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/37"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/30",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/37"
             }
           ]
         },
@@ -1136,36 +1136,36 @@
               "id": "WEB-02.2-T01",
               "title": "Audit current /roadmap, /activity and /library: navigation, dead ends, external GitHub departures, clarity, mobile usability and assistive technology.",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/31",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/38"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/31",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/38"
             },
             {
               "id": "WEB-02.2-T02",
               "title": "Design Now / Next / Later roadmap overview with initiative cards, current statuses, meaningful blockers, review gates and workstream counts only where independently verifiable.",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/31",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/38"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/31",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/38"
             },
             {
               "id": "WEB-02.2-T03",
               "title": "Show scientific programme milestones separately from website/platform delivery, and label date/priority as indicative, not promised.",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/31",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/38"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/31",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/38"
             },
             {
               "id": "WEB-02.2-T04",
               "title": "Define navigation: roadmap → initiative → epic/task → canonical HPI docs; GitHub external only for contribution/source history, never as default content reading.",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/31",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/38"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/31",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/38"
             },
             {
               "id": "WEB-02.2-T05",
               "title": "Specify responsive/mobile layout, readable empty/error/loading states and accessible filtering/search only if useful at current scale.",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/31",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/38"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/31",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/38"
             }
           ]
         },
@@ -1179,36 +1179,36 @@
               "id": "WEB-02.3-T01",
               "title": "Define stable routes /initiatives/{id} and breadcrumbs; add canonical links from /roadmap and /activity.",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/32",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/39"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/32",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/39"
             },
             {
               "id": "WEB-02.3-T02",
               "title": "Create initiative header model: mission/desired outcome, priority, phase, real status, dependencies, genuine decisions, deliverables and review gate.",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/32",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/39"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/32",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/39"
             },
             {
               "id": "WEB-02.3-T03",
               "title": "Display epics with ordered task checklists and status history; avoid implying completion when only a PR or manuscript draft exists.",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/32",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/39"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/32",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/39"
             },
             {
               "id": "WEB-02.3-T04",
               "title": "Add evidence/reference panel with HPI-hosted pages, source version, CI/PR proofs and explicit 'review pending' states.",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/32",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/39"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/32",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/39"
             },
             {
               "id": "WEB-02.3-T05",
               "title": "Avoid duplicating a complex issue-editing UI: HPI pages are read-only; verified contribution/source edit links may point to GitHub.",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/32",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/39"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/32",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/39"
             }
           ]
         },
@@ -1222,43 +1222,43 @@
               "id": "WEB-02.4-T01",
               "title": "Separate work completion (merged PR/closed issue/acceptance) from research validation (reviewed/ratified/ethics approved) and human prosperity outcomes (not yet measured).",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/33",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/41"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/33",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/41"
             },
             {
               "id": "WEB-02.4-T02",
               "title": "Define progress denominators: counts of specifically tracked, nonduplicate work items and evidence of acceptance; avoid arbitrary percentage indicators and deceptive '100% impact'.",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/33",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/41"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/33",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/41"
             },
             {
               "id": "WEB-02.4-T03",
               "title": "Display last verified Git revision/time, cached feed age and safe unknown/stale/error status for public GitHub sources.",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/33",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/41"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/33",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/41"
             },
             {
               "id": "WEB-02.4-T04",
               "title": "Reconcile roadmap status and GitHub issue events; support early phase / planned / in progress / draft published / review pending / blocked / done with clear user-facing rules.",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/33",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/41"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/33",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/41"
             },
             {
               "id": "WEB-02.4-T05",
               "title": "Accessibility-safe status badges, supporting text and source links; do not inject untrusted issue strings as HTML.",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/33",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/41"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/33",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/41"
             },
             {
               "id": "WEB-02.4-T06",
               "title": "Add tests for stale feed, false closure, missing CI, independent-review gates, sources that contradict summary and zero validated beneficiaries.",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/33",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/41"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/33",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/41"
             }
           ]
         },
@@ -1272,36 +1272,36 @@
               "id": "WEB-02.5-T01",
               "title": "Register WEB-02 P1/NEXT in SolOS's HPI public roadmap snapshot and link the canonical HPI issue/roadmap; retain explicit snapshot date.",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/34",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/42"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/34",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/42"
             },
             {
               "id": "WEB-02.5-T02",
               "title": "Document read-only/public contract for a future version-pinned status projection to SolOS, with allowed fields, source SHA, cache age, no writes and failure abstention.",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/34",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/42"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/34",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/42"
             },
             {
               "id": "WEB-02.5-T03",
               "title": "Update the permission-gated SolOS HPI project profile to display new workstream *when reviewed and implemented*; avoid new autonomous agents, cross-DB joins or owner grants.",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/34",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/42"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/34",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/42"
             },
             {
               "id": "WEB-02.5-T04",
               "title": "Map the initiative in HubOS's HPI portfolio tracking with exactly one record and avoid duplicate initiative ownership.",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/34",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/42"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/34",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/42"
             },
             {
               "id": "WEB-02.5-T05",
               "title": "QA no private SolOS workspace leakage, no participant records, no unauthorised commands/ingestion from GitHub, and no claims that a pinned snapshot auto-refreshes.",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/34",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/42"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/34",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/42"
             }
           ]
         },
@@ -1315,36 +1315,36 @@
               "id": "WEB-02.6-T01",
               "title": "Add automated unit/contract tests and Playwright Chromium E2E for routes, issue states, filters, keyboard navigation, focus, 200% text enlargement and 400% reflow-equivalent.",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/35",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/43"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/35",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/43"
             },
             {
               "id": "WEB-02.6-T02",
               "title": "Run axe-core WCAG 2.2 AA and accessible-name checks; record limitations of automation versus genuine screen-reader verification.",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/35",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/43"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/35",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/43"
             },
             {
               "id": "WEB-02.6-T03",
               "title": "Test mobile/tablet/desktop layouts, canonical SEO, navigation of all first-party documents, screen reader semantics and safe provider outage.",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/35",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/43"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/35",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/43"
             },
             {
               "id": "WEB-02.6-T04",
               "title": "Verify CircleCI (not GitHub Actions), Vercel Preview and exact production revision; keep WEB-01 release protections and monitoring intact.",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/35",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/43"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/35",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/43"
             },
             {
               "id": "WEB-02.6-T05",
               "title": "Define ownership, staleness policy, independent content review needs, rollback and maintenance runbook with no invented progress counters.",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/35",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/43"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/35",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/43"
             }
           ]
         }
@@ -1740,15 +1740,15 @@
               "id": "F0-05.2-T01",
               "title": "Write falsifiable receipt-based question, study unit, ethical comparator alternatives and noncausal fallback",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/72",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/74"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/72",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/74"
             },
             {
               "id": "F0-05.2-T02",
               "title": "Define potential harms, equity, costs, unknown power, lawful data requirements and seven field vetoes",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/72",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/74"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/72",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/74"
             }
           ]
         }
@@ -1840,29 +1840,29 @@
               "id": "RT-01.1-T01",
               "title": "Catalogue lawfully reusable research sources and aggregate datasets with metadata and licence provenance",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/56",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/63"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/56",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/63"
             },
             {
               "id": "RT-01.1-T02",
               "title": "Design reproducible source ingestion and normalization with version pinning and deduplication",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/56",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/63"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/56",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/63"
             },
             {
               "id": "RT-01.1-T03",
               "title": "Specify exportable public evidence metadata, documented missingness and source/retraction tracking",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/56",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/63"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/56",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/63"
             },
             {
               "id": "RT-01.1-T04",
               "title": "Plan automated tests for malformed source, unknown rights, stale data and provenance drift",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/56",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/63"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/56",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/63"
             }
           ]
         },
@@ -1876,29 +1876,29 @@
               "id": "RT-01.2-T01",
               "title": "Design transparent outcome schema with denominators, comparators, follow-up, uncertainty and harms",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/57",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/64"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/57",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/64"
             },
             {
               "id": "RT-01.2-T02",
               "title": "Plan reusable evaluation and synthetic simulation modules with no claims of established causal impact",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/57",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/64"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/57",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/64"
             },
             {
               "id": "RT-01.2-T03",
               "title": "Align tools with F0-03 scientific review and independently assessed quality requirements",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/57",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/64"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/57",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/64"
             },
             {
               "id": "RT-01.2-T04",
               "title": "Define test fixtures for null/adverse effects, data leakage and synthetic-versus-observed labelling",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/57",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/64"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/57",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/64"
             }
           ]
         },
@@ -1912,29 +1912,29 @@
               "id": "RT-01.3-T01",
               "title": "Specify pinned scripts/notebooks and deterministic, lightweight CI workflows",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/58",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/65"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/58",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/65"
             },
             {
               "id": "RT-01.3-T02",
               "title": "Design documented reusable methods, citation manifests and compatible open-source licences",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/58",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/65"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/58",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/65"
             },
             {
               "id": "RT-01.3-T03",
               "title": "Plan artifact provenance, correction history, transparent publishing and accessibility",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/58",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/65"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/58",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/65"
             },
             {
               "id": "RT-01.3-T04",
               "title": "Reuse CircleCI, Vercel, HPI public sources and SolOS read-only views; avoid redundant infrastructure",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/58",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/65"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/58",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/65"
             }
           ]
         },
@@ -1948,29 +1948,29 @@
               "id": "RT-01.4-T01",
               "title": "Define aggregate/public-safe versus sensitive research data classification and access gates",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/59",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/66"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/59",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/66"
             },
             {
               "id": "RT-01.4-T02",
               "title": "Specify multilingual accessible, low-bandwidth and offline-inclusive research tooling interfaces",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/59",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/66"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/59",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/66"
             },
             {
               "id": "RT-01.4-T03",
               "title": "Audit software/data licensing, contribution governance, privacy and independent review requirements",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/59",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/66"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/59",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/66"
             },
             {
               "id": "RT-01.4-T04",
               "title": "Separate delivered code, scientific validation, hypothetical simulations and measured beneficiary impact",
               "status": "complete",
-              "sourceIssue": "https://github.com/saver1991/human-prosperity-initiative/issues/59",
-              "evidence": "https://github.com/saver1991/human-prosperity-initiative/pull/66"
+              "sourceIssue": "https://github.com/svtmzt/human-prosperity-initiative/issues/59",
+              "evidence": "https://github.com/svtmzt/human-prosperity-initiative/pull/66"
             }
           ]
         }

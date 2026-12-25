@@ -51,7 +51,7 @@ Charity Commission sources: [Charitable purposes](https://www.gov.uk/government/
 - Separate founder/technical stewardship from independent scientific conclusions, research protocol approval, confidential personal-data decisions and finance disbursements. Open-source PR merge is not board or ethics approval.
 - Disclose conflicts; independently approve and minute any related-party contracts. **No presumption that trustees or founder can receive salary or trustee remuneration** without lawful authority, governing-document checks and independent decision. See [Charity Commission CC11](https://www.gov.uk/government/publications/charities-paying-a-trustee-or-a-connected-person-understand-the-rules-cc11).
 - Require documented grant restrictions, dual spending approvals, financial statements, audit/examination obligations as applicable, public-benefit reporting and independent research access. Regulatory thresholds change; confirm filing thresholds at actual registration. [2026 threshold changes](https://www.gov.uk/government/publications/charity-accounts/threshold-changes-at-a-glance).
-- No public safeguarding intake of claimant details until a verified accountable human officer and secure channel exist ([F0-04.1 #26](https://github.com/saver1991/human-prosperity-initiative/issues/26)).
+- No public safeguarding intake of claimant details until a verified accountable human officer and secure channel exist ([F0-04.1 #26](https://github.com/svtmzt/human-prosperity-initiative/issues/26)).
 
 ## 4. International mandate is distinct from domicile
 
@@ -67,9 +67,9 @@ Approach for the first stage: work through an **actual** authorised local instit
 
 **Stage B: test fiscal hosting**, verify one real eligible host's charity/research standing and ability to contract, operate internationally and sponsor ethically reviewed Newham work. Any contact or binding negotiations require separate founder authorisation and carefully scoped representation.
 
-**Stage C: if independence justified**, qualified lawyer reviews objects, public benefit, geographic coverage, registration pathway, CIO model constitution, name/availability and principal office; recruit real eligible trustees; finance professional reviews 24-month budget; obtain founder **INCORPORATE / HOST / HOLD** decision under [F0-04.7 #51](https://github.com/saver1991/human-prosperity-initiative/issues/51). Prepare statutory filings only upon explicit approval.
+**Stage C: if independence justified**, qualified lawyer reviews objects, public benefit, geographic coverage, registration pathway, CIO model constitution, name/availability and principal office; recruit real eligible trustees; finance professional reviews 24-month budget; obtain founder **INCORPORATE / HOST / HOLD** decision under [F0-04.7 #51](https://github.com/svtmzt/human-prosperity-initiative/issues/51). Prepare statutory filings only upon explicit approval.
 
-**Stage D: separate research ethics and lawful data readiness.** No organisational legal form alone approves Newham fieldwork or lawful access to DWP/council records ([F0-05 #11](https://github.com/saver1991/human-prosperity-initiative/issues/11), [RT-GATE-01 #67](https://github.com/saver1991/human-prosperity-initiative/issues/67)).
+**Stage D: separate research ethics and lawful data readiness.** No organisational legal form alone approves Newham fieldwork or lawful access to DWP/council records ([F0-05 #11](https://github.com/svtmzt/human-prosperity-initiative/issues/11), [RT-GATE-01 #67](https://github.com/svtmzt/human-prosperity-initiative/issues/67)).
 
 ### Adviser question pack (explicitly unresolved)
 

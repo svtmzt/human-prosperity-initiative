@@ -28,4 +28,4 @@ Require a plan that explains why affected people should review the outcome defin
 - No funder/founder right to alter analyses or suppress negative findings.
 - No private respondent or service-eligibility records in public Git or unapproved Neon datasets.
 
-Related: [Charter candidate V0.4](../founding-charter-ratification-candidate-v0.4.md), [F0-03 review issue #19](https://github.com/saver1991/human-prosperity-initiative/issues/19), [F0-04 issue #6](https://github.com/saver1991/human-prosperity-initiative/issues/6).
+Related: [Charter candidate V0.4](../founding-charter-ratification-candidate-v0.4.md), [F0-03 review issue #19](https://github.com/svtmzt/human-prosperity-initiative/issues/19), [F0-04 issue #6](https://github.com/svtmzt/human-prosperity-initiative/issues/6).

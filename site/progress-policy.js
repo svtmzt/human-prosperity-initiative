@@ -55,7 +55,7 @@ export function acceptedTechnicalTasks(initiative){
    total++;
    if(TECHNICAL_STATES.has(task.status)){
     if(typeof task.evidence==="string"&&
-       /^https:\/\/github\.com\/saver1991\/human-prosperity-initiative\/pull\/[1-9]\d*$/.test(task.evidence))
+       /^https:\/\/github\.com\/svtmzt\/human-prosperity-initiative\/pull\/[1-9]\d*$/.test(task.evidence))
        accepted++;
     else evidenceMissing++;
    }

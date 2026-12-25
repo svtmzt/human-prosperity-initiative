@@ -13,7 +13,7 @@
 | Safeguarding and data | No field studies/identifiable data, lawful basis and ethical consent are separate requirements | Ready for local legal/ethics review |
 | Distributive impacts | Do not substitute website visitors, programme registrations or applications for verified welfare improvements | Ready for review |
 | Legal identity | Working name, individual GitHub owner and non-incorporated status are explicit | Ready for organisational review |
-| Translations | English V0.4 candidate expands the V0.3 English summary and is **not** an adopted full English/Italian equivalence version | Translation/editorial review remains open |
+| Translations | English V0.4 candidate expands the V0.3 English summary and is **not** an adopted full English/Italian equivalence version; IT V0.3 Drive snapshot indexed in [charter-provenance-v0.3-v0.4.md](charter-provenance-v0.3-v0.4.md) (HPI-CON-02) | Translation/editorial review remains open |
 | Conflict handling | No claims of appointed reviewers/board or founder-independent scientific sign-off | Governance review remains open |
 | Global platform operating model (added 16 Nov 2026) | [Candidate addendum](platform/strategic-operating-model-v0.1.md#charter-implications): mechanism-based, reusable methods across four pillars; mission, values, two horizons and safeguards unchanged | **Open** — founder decision and open review required before any charter text changes; not ratified |
 
@@ -30,7 +30,7 @@
 
 | Entry | Reviewer / role | Declared conflicts | Concrete finding | Disposition and rationale | Evidence |
 | --- | --- | --- | --- | --- | --- |
-| PENDING | **No independent or affected-community submission recorded** | N/A | Review window is open; none may be invented | V1.0 ratification blocked until review and attributable founder decision | [Issue #10](https://github.com/saver1991/human-prosperity-initiative/issues/10) |
+| PENDING | **No independent or affected-community submission recorded** | N/A | Review window is open; none may be invented | V1.0 ratification blocked until review and attributable founder decision | [Issue #10](https://github.com/svtmzt/human-prosperity-initiative/issues/10) |
 
 **Review method:** open a focused GitHub Issue comment or PR; reviewers must disclose professional/financial conflicts relevant to their critique. Where safe accessible private reporting is unavailable, *do not* ask people to provide identifying hardship, medical data, financial records or safeguarding complaints in public GitHub discussions. Document serious concerns without identifying anyone.
 

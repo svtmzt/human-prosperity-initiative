@@ -38,15 +38,15 @@ The audited programme tree is **Programme → Initiative → Epic → Task**. St
 
 ## Decision and implementation sequence
 
-1. WEB-02.1: **delivered** public model, test fixtures, provenance and source matrix ([PR #37](https://github.com/saver1991/human-prosperity-initiative/pull/37)).
-2. WEB-02.2: **delivered** accessible [/roadmap](/roadmap) dashboard with Now/Next/Later, thematic separation, first-party documentation and honest snapshot banner ([PR #38](https://github.com/saver1991/human-prosperity-initiative/pull/38)).
-3. WEB-02.3: **delivered** 11 stable [/initiatives/web-02](/initiatives/web-02) and sibling initiative detail pages with nested epic/task lists and first-party sources ([PR #39](https://github.com/saver1991/human-prosperity-initiative/pull/39)).
-4. WEB-02.4: **delivered** the read-only public issue freshness and contradiction overlay, without task writeback ([PR #41](https://github.com/saver1991/human-prosperity-initiative/pull/41)).
+1. WEB-02.1: **delivered** public model, test fixtures, provenance and source matrix ([PR #37](https://github.com/svtmzt/human-prosperity-initiative/pull/37)).
+2. WEB-02.2: **delivered** accessible [/roadmap](/roadmap) dashboard with Now/Next/Later, thematic separation, first-party documentation and honest snapshot banner ([PR #38](https://github.com/svtmzt/human-prosperity-initiative/pull/38)).
+3. WEB-02.3: **delivered** 11 stable [/initiatives/web-02](/initiatives/web-02) and sibling initiative detail pages with nested epic/task lists and first-party sources ([PR #39](https://github.com/svtmzt/human-prosperity-initiative/pull/39)).
+4. WEB-02.4: **delivered** the read-only public issue freshness and contradiction overlay, without task writeback ([PR #41](https://github.com/svtmzt/human-prosperity-initiative/pull/41)).
 5. WEB-02.5: **delivered** the GET-only SolOS HPI projection and an idempotent governance mirror under the existing HPI company in HubOS (see [cross-system record](WEB-02-cross-system-integration.md)).
-6. WEB-02.6: **technical delivery completed** with [PR #43](https://github.com/saver1991/human-prosperity-initiative/pull/43): 611/611 automated Chromium checks, zero reported axe WCAG 2.2 AA violations, 21 routes, extended scheduled watch and [release runbook](WEB-02-release-and-maintenance.md). Human screen-reader acceptance and Vercel post-merge publication hold remain separate WEB-01 items.
+6. WEB-02.6: **technical delivery completed** with [PR #43](https://github.com/svtmzt/human-prosperity-initiative/pull/43): 611/611 automated Chromium checks, zero reported axe WCAG 2.2 AA violations, 21 routes, extended scheduled watch and [release runbook](WEB-02-release-and-maintenance.md). Human screen-reader acceptance and Vercel post-merge publication hold remain separate WEB-01 items.
 
 ## Security and science boundaries
 
 Project metadata is not study data. No model permission, funding, outreach, participant recruitment, private case record, cross-service database read/write or unapproved API billing is introduced. HPI remains a **working name** and **not incorporated**. F0-03.1 is an **internal preliminary review**, not independent scientific endorsement. Web delivery, issue closure and document publication are not causal measurements of improved human prosperity.
 
-**Acceptance:** `npm run check` and exact-SHA CircleCI website-quality/Chromium checks; source snapshot validation; no passwords or personal identifiers in the projection; explicit user-facing caveats. Future changes to source schema require a reviewed PR with tests. [WEB-02.1 #30](https://github.com/saver1991/human-prosperity-initiative/issues/30).
+**Acceptance:** `npm run check` and exact-SHA CircleCI website-quality/Chromium checks; source snapshot validation; no passwords or personal identifiers in the projection; explicit user-facing caveats. Future changes to source schema require a reviewed PR with tests. [WEB-02.1 #30](https://github.com/svtmzt/human-prosperity-initiative/issues/30).

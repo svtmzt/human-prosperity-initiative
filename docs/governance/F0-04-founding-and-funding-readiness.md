@@ -23,14 +23,14 @@ References: [Charity Commission international risk guidance](https://www.gov.uk/
 
 | Epic | Owner role (not appointed) | Outcome | Source |
 |---|---|---|---|
-| **F0-04.2 — Legal structure and objects** | Founder + qualified charity-law counsel | Comparative CIO/CIC/guarantee company/fiscal host decision and draft worldwide objects | [#47](https://github.com/saver1991/human-prosperity-initiative/issues/47) |
-| **F0-04.3 — Accountable governance** | Independent trustees/advisers (not appointed) | Board capability matrix, human oversight, financial controls, COI and research independence | [#48](https://github.com/saver1991/human-prosperity-initiative/issues/48) |
-| **F0-04.4 — 12–24 month financing model** | Founder + finance/accounting reviewer | Explicit lean/base/expanded operating cost, restricted vs unrestricted support, reserve/runway scenarios | [#52](https://github.com/saver1991/human-prosperity-initiative/issues/52) |
-| **F0-04.5 — Funding and institutional partners** | Fundraising/research lead (not appointed) | Dated verified funder eligibility, noncommercial support case and potential fiscal hosts | [#49](https://github.com/saver1991/human-prosperity-initiative/issues/49) |
-| **F0-04.6 — International operating model** | Qualified compliance/local partners (not appointed) | Global operations, local entity/partner rules, safeguarding, donor-fund tracking and cross-border data checks | [#50](https://github.com/saver1991/human-prosperity-initiative/issues/50) |
-| **F0-04.7 — Decision gate** | Founder, then eligible legal governance | Attributable **INCORPORATE / HOST / HOLD** decision, conditional execution plan | [#51](https://github.com/saver1991/human-prosperity-initiative/issues/51) |
+| **F0-04.2 — Legal structure and objects** | Founder + qualified charity-law counsel | Comparative CIO/CIC/guarantee company/fiscal host decision and draft worldwide objects | [#47](https://github.com/svtmzt/human-prosperity-initiative/issues/47) |
+| **F0-04.3 — Accountable governance** | Independent trustees/advisers (not appointed) | Board capability matrix, human oversight, financial controls, COI and research independence | [#48](https://github.com/svtmzt/human-prosperity-initiative/issues/48) |
+| **F0-04.4 — 12–24 month financing model** | Founder + finance/accounting reviewer | Explicit lean/base/expanded operating cost, restricted vs unrestricted support, reserve/runway scenarios | [#52](https://github.com/svtmzt/human-prosperity-initiative/issues/52) |
+| **F0-04.5 — Funding and institutional partners** | Fundraising/research lead (not appointed) | Dated verified funder eligibility, noncommercial support case and potential fiscal hosts | [#49](https://github.com/svtmzt/human-prosperity-initiative/issues/49) |
+| **F0-04.6 — International operating model** | Qualified compliance/local partners (not appointed) | Global operations, local entity/partner rules, safeguarding, donor-fund tracking and cross-border data checks | [#50](https://github.com/svtmzt/human-prosperity-initiative/issues/50) |
+| **F0-04.7 — Decision gate** | Founder, then eligible legal governance | Attributable **INCORPORATE / HOST / HOLD** decision, conditional execution plan | [#51](https://github.com/svtmzt/human-prosperity-initiative/issues/51) |
 
-**Existing F0-04.1:** [human safeguarding/reporting governance #26](https://github.com/saver1991/human-prosperity-initiative/issues/26) remains a separate hard gate for any community outreach, not superseded by financing plans.
+**Existing F0-04.1:** [human safeguarding/reporting governance #26](https://github.com/svtmzt/human-prosperity-initiative/issues/26) remains a separate hard gate for any community outreach, not superseded by financing plans.
 
 ## Sequencing and milestones
 - **Stage A — desk preparation (can be done without external permissions):** legal-form and charitable-purpose analysis, draft constitution, proposed governance, hypothetical budget, verified funding eligibility catalogue and country-compliance checklist. AI-assisted output is **not** regulated legal/financial advice.
