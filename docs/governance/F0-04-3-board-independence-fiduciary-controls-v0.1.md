@@ -4,7 +4,7 @@
 
 **No statutory charity, board, trustees, bank account, appointed safeguarding lead, grant authority, independent methodological reviewer, fiscal sponsor or ethics committee currently exists.** HPI currently has a founder-administered public research repository. This document is *not* adopted articles, binding financial policy, charity registration, an external endorsement or permission for field research, public donation solicitation, partner contracts or transfers.
 
-**Scope:** F0-04.3 [#48](https://github.com/saver1991/human-prosperity-initiative/issues/48); consistent with [provisional governance V0.2](../../GOVERNANCE.md), [legal options F0-04.2](F0-04-2-legal-structure-and-international-objects-v0.1.md), [budget F0-04.4](F0-04-4-operating-budget-and-sustainability-v0.1.md), [safeguarding F0-04.1 #26](https://github.com/saver1991/human-prosperity-initiative/issues/26) and [independent science review F0-03.1 #19](https://github.com/saver1991/human-prosperity-initiative/issues/19).
+**Scope:** F0-04.3 [#48](https://github.com/svtmzt/human-prosperity-initiative/issues/48); consistent with [provisional governance V0.2](../../GOVERNANCE.md), [legal options F0-04.2](F0-04-2-legal-structure-and-international-objects-v0.1.md), [budget F0-04.4](F0-04-4-operating-budget-and-sustainability-v0.1.md), [safeguarding F0-04.1 #26](https://github.com/svtmzt/human-prosperity-initiative/issues/26) and [independent science review F0-03.1 #19](https://github.com/svtmzt/human-prosperity-initiative/issues/19).
 
 ## 1. Model and accountability
 
@@ -71,7 +71,7 @@ This pack does not implement a private reporting system and **does not close #26
 ## 6. Recruitment, ratification and records (not performed)
 
 Proposed sequence — all **pending actual people and decisions**:
-1. Founder records legal-form decision or HOLD under [#51](https://github.com/saver1991/human-prosperity-initiative/issues/51), and counsel reconciles the model CIO constitution or host agreement with HPI's charter and decision rights.
+1. Founder records legal-form decision or HOLD under [#51](https://github.com/svtmzt/human-prosperity-initiative/issues/51), and counsel reconciles the model CIO constitution or host agreement with HPI's charter and decision rights.
 2. Publish accessible role profiles, transparent selection criteria, skills/gap assessment and safeguards for independent/lived-experience participation; do **not** publish personal application details.
 3. Human-led eligibility and independence due diligence, voluntary consent, identity/fitness where legally required, sanctions/disqualification checks appropriate to role, declarations and documented appointment by authorised body.
 4. Inaugural lawful board/host meeting: constitute quorum, adopt conflict, finance, complaints, grant, procurement, risk and safeguarding policies, approve budget and bank mandates, sign minutes, establish review dates. Legal counsel to verify any required registration first.

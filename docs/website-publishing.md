@@ -4,7 +4,7 @@
 
 ## Automatic publishing
 
-- Vercel is connected to `saver1991/human-prosperity-initiative` `main` and builds from that exact checkout using `npm run check` (build **and** tests). CircleCI runs the same check on commits.
+- Vercel is connected to `svtmzt/human-prosperity-initiative` `main` and builds from that exact checkout using `npm run check` (build **and** tests). CircleCI runs the same check on commits.
 - `scripts/build.mjs` discovers every Markdown and CSV file under `docs/` and `research/`, plus public root documents such as `README.md`, `GOVERNANCE.md` and `CONTRIBUTING.md`.
 - The generator renders a corresponding on-site page for every discovered document, generates research and library indexes, reads `portfolio/project.json` and `research/evidence-ledger.csv` to populate homepage counts, and builds a complete sitemap.
 - A changed document automatically changes its generated page **on the next successful deployment**; a newly added document automatically gets its own internal route and appears in the library, without manually updating website components.

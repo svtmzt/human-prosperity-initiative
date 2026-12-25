@@ -5,7 +5,7 @@
 ## Architecture and source authority
 
 - Public home: [HPI roadmap](/roadmap), [WEB-02 detail](/initiatives/web-02), [public activity](/activity), [publication freshness](/status), and [roadmap source](/library/docs/roadmap-source).
-- Canonical repository: [HPI GitHub](https://github.com/saver1991/human-prosperity-initiative) `main`; HPI scientific/task authority. Source descriptors: `portfolio/project.json` + `portfolio/public-roadmap.json`; Node contract `scripts/roadmap-model.mjs`.
+- Canonical repository: [HPI GitHub](https://github.com/svtmzt/human-prosperity-initiative) `main`; HPI scientific/task authority. Source descriptors: `portfolio/project.json` + `portfolio/public-roadmap.json`; Node contract `scripts/roadmap-model.mjs`.
 - Documentation and HTML are built reproducibly using `npm run check` (generate `dist`, run `node --test tests/*.test.mjs`), with allowlisted Markdown source links resolved to first-party HPI pages.
 - **Issue state:** same-origin public `GET /api/issues` shows live-ish GitHub issue status on page load, cached by the provider; `site/progress-policy.js` enforces strict schema and a **15-minute** freshness window. The visible editorial project/epic/task snapshot has its own reviewed date and release SHA. An open or closed ticket does **not** change scientific study approval, charter ratification, participant outcomes or independently validated impact.
 - [SolOS HPI project profile](https://solos-autonomous-poc.vercel.app/projects/human-prosperity-initiative) has a verified, cached read-only summary of the public HPI source; it may require an authorised Vercel login due to Deployment Protection. It has **no** HPI/HubOS database credentials and cannot edit HPI tasks or issue agent commands.
@@ -20,7 +20,7 @@
    - `Vercel` — Preview READY, no production bypass.
 3. Read any failure logs, fix and re-run on the **new** head SHA. GitHub main branch protection requires an up-to-date PR, status checks and resolved conversations. CI runs on free GitHub Actions hosted runners (public repository); no paid CI or monitoring vendor is used. CircleCI was retired on 16 Nov 2026 ([decision 0005](decisions/0005-ci-github-actions.md)).
 4. Merge only after required statuses PASS. Confirm the **new merged SHA**, Vercel production READY on exactly that SHA, and production `/publication.json` revision matches the GitHub `main` commit. Verify `/roadmap`, `/initiatives/web-02`, a research initiative, `/public-roadmap.json`, `/activity` and `/status` respond with expected content and correct states.
-5. Verify `main` GitHub Actions website-quality **and** browser-accessibility on the merged SHA, not merely the pre-merge PR SHA, before declaring post-merge browser QA accepted. Note **WEB-01 limitation:** Vercel Git integration can still put the site live before post-merge CI finishes. True Vercel Deployment Checks/staged promotion are **not** configured; [WEB-01 #9](https://github.com/saver1991/human-prosperity-initiative/issues/9) tracks this independently.
+5. Verify `main` GitHub Actions website-quality **and** browser-accessibility on the merged SHA, not merely the pre-merge PR SHA, before declaring post-merge browser QA accepted. Note **WEB-01 limitation:** Vercel Git integration can still put the site live before post-merge CI finishes. True Vercel Deployment Checks/staged promotion are **not** configured; [WEB-01 #9](https://github.com/svtmzt/human-prosperity-initiative/issues/9) tracks this independently.
 6. Save a release evidence trail: accepted HPI issue, PR, SHA, GitHub Actions run/artifacts, production deployment and exact public source. HubOS mirror changes require their own review, duplicate checks, concurrency guard, backup and verification; never imply automatic sync.
 
 ## Browser/accessibility coverage and limits
@@ -42,6 +42,6 @@ No search/filter UI was added to the small 11-initiative public catalogue: Now/N
 
 ## Real acceptance and outstanding unrelated gates
 
-This playbook and regression test suite are maintained under [WEB-02.6 #35](https://github.com/saver1991/human-prosperity-initiative/issues/35). Closing that technical epic requires reproducible CI + browser evidence and accurate publication revision checks. Independent scientific approval and measurable human welfare improvements are **not** part of a website release.
+This playbook and regression test suite are maintained under [WEB-02.6 #35](https://github.com/svtmzt/human-prosperity-initiative/issues/35). Closing that technical epic requires reproducible CI + browser evidence and accurate publication revision checks. Independent scientific approval and measurable human welfare improvements are **not** part of a website release.
 
 Separate WEB-01 operational gaps remain: genuinely enforced post-merge Vercel Deployment Checks or staged promotion, provider-attributed spend alerts, verified human screen reader acceptance and legal/ethical participant safeguards. These are not silently marked complete by closing WEB-02.

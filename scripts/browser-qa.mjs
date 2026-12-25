@@ -283,7 +283,7 @@ if(route==="/research/source-catalog"){
    await page.locator("#issue-list .issue-row").first().waitFor({timeout:10000});
    record("on-site public task feed",await page.locator("#issue-list .issue-row").count()===1);
    const href=await page.locator("#issue-list .issue-row a.issue-discuss").first().getAttribute("href");
-   record("external discussion clearly linked",href==="https://github.com/saver1991/human-prosperity-initiative/issues/9");
+   record("external discussion clearly linked",href==="https://github.com/svtmzt/human-prosperity-initiative/issues/9");
    const local=await page.locator("#issue-list .issue-row a.issue-local").first().getAttribute("href");
    record("on-site issue to initiative navigation",local==="/initiatives/web-01");
    await page.goto(base+"/roadmap",{waitUntil:"networkidle"});

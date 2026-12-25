@@ -42,4 +42,4 @@ Score **0 = not defensible**, **1 = important revision needed**, **2 = sufficien
 
 ## Responses and publication rule
 
-HPI records actual independent responses in issue [#19](https://github.com/saver1991/human-prosperity-initiative/issues/19) or a linked PR, with attribution/COI and a line-by-line method-change disposition. Revisions remain provisional until a documented qualified independent review and affected-community participation are obtained where ethically/legally feasible. Separate secure safeguarding/data channels are prerequisites for collecting personal feedback. Preserve dissent without revealing sensitive identities.
+HPI records actual independent responses in issue [#19](https://github.com/svtmzt/human-prosperity-initiative/issues/19) or a linked PR, with attribution/COI and a line-by-line method-change disposition. Revisions remain provisional until a documented qualified independent review and affected-community participation are obtained where ethically/legally feasible. Separate secure safeguarding/data channels are prerequisites for collecting personal feedback. Preserve dissent without revealing sensitive identities.

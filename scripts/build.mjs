@@ -484,7 +484,7 @@ for(const [placeholder,replacement] of substitutions){
 }
 if(!homepage.includes('<div class="wrap footer-bottom">'))throw Error("Homepage trust/footer insertion target missing");
 homepage=homepage.replace('<div class="wrap footer-bottom">',trustFooter+'<div class="wrap footer-bottom">');
-homepage=homepage.replaceAll("https://github.com/saver1991/human-prosperity-initiative","https://github.com/svtmzt/human-prosperity-initiative");
+homepage=homepage.replaceAll("https://github.com/svtmzt/human-prosperity-initiative","https://github.com/svtmzt/human-prosperity-initiative");
 await publish("/",homepage);
 const allRoutes=[...new Set([...STATIC_ROUTES,...routes.values(),"/library/docs/roadmap-source","/research/source-catalog","/research/outcome-lab","/research/reproducibility","/research/newham-pension-credit","/research/newham-prepilot","/research/responsible-tools","/research/responsible-tools/it","/tools/glossary",...platform.routes,...publicRoadmap.initiatives.map(x=>"/initiatives/"+slug(x.id))])].sort();
 const xml='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+

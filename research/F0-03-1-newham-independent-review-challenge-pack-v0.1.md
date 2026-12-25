@@ -37,4 +37,4 @@ A real qualified reviewer should disclose role, expertise, any conflicts and whe
 
 Scientific critique should be methodological **without private claimant information**. Any future community consultation or welfare-related participant data require an appropriate institution and protected lawful safeguarding route; a GitHub issue is **not** such a channel. No external invitations or participant recruitment are part of this preparation.
 
-The bounded **review-document preparation [#73](https://github.com/saver1991/human-prosperity-initiative/issues/73)** can complete. Mandatory genuine external methods and community approval **[F0-03.1 #19](https://github.com/saver1991/human-prosperity-initiative/issues/19)** remains OPEN; an AI assistant cannot independently review its own scientific V1.0.
+The bounded **review-document preparation [#73](https://github.com/svtmzt/human-prosperity-initiative/issues/73)** can complete. Mandatory genuine external methods and community approval **[F0-03.1 #19](https://github.com/svtmzt/human-prosperity-initiative/issues/19)** remains OPEN; an AI assistant cannot independently review its own scientific V1.0.

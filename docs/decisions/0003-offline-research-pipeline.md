@@ -33,6 +33,6 @@ The initial HPI research register includes 39 bibliographic references, 34 abstr
 
 ## Technical acceptance evidence
 
-HPI [RT-01.3 PR #65](https://github.com/saver1991/human-prosperity-initiative/pull/65) carries the code, runbook, tests and CI integration. Publication should be considered accepted **only** after CircleCI quality and browser checks pass on the reviewed SHA and Vercel Production is READY for the merged `main` SHA.
+HPI [RT-01.3 PR #65](https://github.com/svtmzt/human-prosperity-initiative/pull/65) carries the code, runbook, tests and CI integration. Publication should be considered accepted **only** after CircleCI quality and browser checks pass on the reviewed SHA and Vercel Production is READY for the merged `main` SHA.
 
-**Parent epic:** [RT-01 #55](https://github.com/saver1991/human-prosperity-initiative/issues/55), child [RT-01.3 #58](https://github.com/saver1991/human-prosperity-initiative/issues/58). F0-03 independent methodology review and F0-04 legal/funding gates remain unchanged.
+**Parent epic:** [RT-01 #55](https://github.com/svtmzt/human-prosperity-initiative/issues/55), child [RT-01.3 #58](https://github.com/svtmzt/human-prosperity-initiative/issues/58). F0-03 independent methodology review and F0-04 legal/funding gates remain unchanged.

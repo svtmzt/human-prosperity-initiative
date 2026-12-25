@@ -83,7 +83,7 @@ test("new dossiers and budget CSV are served as internal HPI library pages",asyn
   const html=await read("dist"+route+".html");
   assert.match(html,/<main id="main"/);
   assert.match(html,/not a registered foundation/i);
-  assert.ok(!html.includes("href=\"https://github.com/saver1991/human-prosperity-initiative/issues/"));
+  assert.ok(!html.includes("href=\"https://github.com/svtmzt/human-prosperity-initiative/issues/"));
  }
  const budget=await read("dist"+mapping[2][1]+".html");
  assert.match(budget,/href="\/library\/docs\/governance\/f0-04-4-operating-budget-scenarios-v0-1"/);

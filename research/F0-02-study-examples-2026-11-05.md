@@ -41,4 +41,4 @@ This note checks one peer-reviewed primary study in each initial domain. It deli
 4. For any prospective pilot, define a credible counterfactual, primary outcome, follow-up, total cost, equity/harms and independent methods review.
 5. Future review must examine publication bias, external validity, conflicts of interest and contrary findings.
 
-**Progress relative to F0-02.2:** 3 targeted source examples added (one per domain); the goal of a sufficiently broad independently assessed evidence ledger is **not yet met**. GitHub [F0-02.2 issue #1](https://github.com/saver1991/human-prosperity-initiative/issues/1) stays open.
+**Progress relative to F0-02.2:** 3 targeted source examples added (one per domain); the goal of a sufficiently broad independently assessed evidence ledger is **not yet met**. GitHub [F0-02.2 issue #1](https://github.com/svtmzt/human-prosperity-initiative/issues/1) stays open.

@@ -1,6 +1,6 @@
 # ADR-0002 — Proposed accountable governance for an unincorporated HPI
 
-**Date:** 5 November 2026. **Status: Provisional policy for public review, not legal constitution or an appointed board.** Related: [F0-04 #6](https://github.com/saver1991/human-prosperity-initiative/issues/6).
+**Date:** 5 November 2026. **Status: Provisional policy for public review, not legal constitution or an appointed board.** Related: [F0-04 #6](https://github.com/svtmzt/human-prosperity-initiative/issues/6).
 
 ## Context
 

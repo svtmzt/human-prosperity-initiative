@@ -90,7 +90,7 @@ test("adding any new markdown or CSV file automatically creates an on-site route
 test("renderer sends repository file references to internal pages, not GitHub",()=>{
  const routes=buildRouteIndex(["docs/roadmap.md","docs/charter.en.md","research/evidence-ledger.csv"]);
  const md="# Example\n\n[Roadmap](roadmap.md) and [Evidence](../research/evidence-ledger.csv). "+
-  "[Charter](https://github.com/saver1991/human-prosperity-initiative/blob/main/docs/charter.en.md)\n\n"+
+  "[Charter](https://github.com/svtmzt/human-prosperity-initiative/blob/main/docs/charter.en.md)\n\n"+
   "<script>alert(1)</script>";
  const html=renderMarkdown(md,"docs/example.md",routes);
  assert.match(html,/href="\/roadmap"/);

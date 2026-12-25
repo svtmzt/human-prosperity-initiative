@@ -39,9 +39,9 @@ test("partial GitHub results do not imply absent issues are not completed",()=>{
 });
 test("only technically accepted tasks with HPI PR evidence enter the numerator",()=>{
  const initiative={epics:[{tasks:[
-  {id:"A",status:"complete",evidence:"https://github.com/saver1991/human-prosperity-initiative/pull/37"},
+  {id:"A",status:"complete",evidence:"https://github.com/svtmzt/human-prosperity-initiative/pull/37"},
   {id:"B",status:"complete"}, {id:"C",status:"planned"},
-  {id:"D",status:"review",evidence:"https://github.com/saver1991/human-prosperity-initiative/pull/41"}]}]};
+  {id:"D",status:"review",evidence:"https://github.com/svtmzt/human-prosperity-initiative/pull/41"}]}]};
  assert.deepEqual(acceptedTechnicalTasks(initiative),{
   total:4,accepted:1,evidenceMissing:1,impactVerified:false,
   interpretation:"Technical tasks with repository PR evidence, not validated research or beneficiary outcomes."
